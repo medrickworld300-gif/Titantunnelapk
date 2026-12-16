@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TITAN TUNNEL</string>
+
+    <!-- Navigation -->
+    <string name="tab_home">Accueil</string>
+    <string name="tab_profiles">Profils</string>
+    <string name="tab_logs">Journal</string>
+    <string name="tab_settings">Réglages</string>
+
+    <!-- États -->
+    <string name="state_disconnected">Déconnecté</string>
+    <string name="state_connecting">Connexion en cours…</string>
+    <string name="state_connected">Tunnel actif</string>
+    <string name="state_reconnecting">Reconnexion…</string>
+    <string name="state_disconnecting">Déconnexion…</string>
+    <string name="state_error">Échec de la connexion</string>
+    <string name="hint_tap_to_connect">Appuyez pour vous connecter</string>
+
+    <!-- Tableau de bord -->
+    <string name="active_profile">Profil actif</string>
+    <string name="no_profile">Aucun profil — importez une configuration</string>
+    <string name="download">Réception</string>
+    <string name="upload">Envoi</string>
+    <string name="session">Session</string>
+    <string name="total_down">Total reçu</string>
+    <string name="total_up">Total envoyé</string>
+    <string name="network">Réseau</string>
+    <string name="network_type">Type de réseau</string>
+    <string name="local_ip">IP locale</string>
+    <string name="public_ip">IP publique</string>
+
+    <!-- Journal -->
+    <string name="log_all">Tout</string>
+    <string name="log_info">Info</string>
+    <string name="log_success">Succès</string>
+    <string name="log_warn">Alertes</string>
+    <string name="log_error">Erreurs</string>
+    <string name="copy">Copier</string>
+    <string name="clear">Effacer</string>
+    <string name="logs_empty">Aucune entrée dans le journal</string>
+    <string name="logs_copied">Journal copié</string>
+
+    <!-- Profils -->
+    <string name="import_clipboard">Presse-papiers</string>
+    <string name="import_qr">QR code</string>
+    <string name="import_file">Fichier .titan</string>
+    <string name="profiles_empty">Aucun profil. Collez un lien vless://, vmess://, trojan:// ou ss://, scannez un QR code ou importez un fichier .titan.</string>
+    <string name="ping">Tester la latence</string>
+    <string name="ping_fail">Injoignable</string>
+    <string name="export">Exporter</string>
+    <string name="delete">Supprimer</string>
+    <string name="export_title">Exporter la configuration</string>
+    <string name="import_title">Importer la configuration</string>
+    <string name="passphrase">Phrase secrète (facultative)</string>
+    <string name="validity_days">Validité (jours, vide = illimitée)</string>
+    <string name="lock_payload">Verrouiller le payload</string>
+    <string name="lock_sni">Verrouiller le SNI</string>
+    <string name="lock_server">Verrouiller l\'adresse du serveur</string>
+    <string name="lock_mobile_only">Données mobiles uniquement</string>
+    <string name="lock_anti_root">Interdire les appareils rootés</string>
+    <string name="confirm">Valider</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Réglages -->
+    <string name="settings_appearance">Apparence</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="settings_dns">DNS</string>
+    <string name="dns_plain">Standard</string>
+    <string name="dns_doh">DoH</string>
+    <string name="dns_dot">DoT</string>
+    <string name="dns_custom_hint">Adresses séparées par des virgules</string>
+    <string name="settings_network">Réseau</string>
+    <string name="ipv6">Routage IPv6</string>
+    <string name="mtu">MTU</string>
+    <string name="settings_split">Split tunneling</string>
+    <string name="split_off">Désactivé</string>
+    <string name="split_allow">Liste blanche</string>
+    <string name="split_deny">Liste noire</string>
+    <string name="split_choose">Choisir les applications (%1$d)</string>
+    <string name="split_pick_title">Applications</string>
+    <string name="search_apps">Rechercher</string>
+    <string name="split_hint">Les applications des intégrations actives (Grab, Maya) passent toujours par le tunnel.</string>
+    <string name="settings_stability">Stabilité</string>
+    <string name="auto_reconnect">Reconnexion automatique</string>
+    <string name="reconnect_interval">Délai avant reconnexion</string>
+    <string name="keepalive">Intervalle keep-alive</string>
+    <string name="wakelock">Empêcher la mise en veille du processus</string>
+    <string name="turbo_udp">Mode Turbo (UDPGW)</string>
+    <string name="turbo_udp_desc">Relais UDP pour les jeux et les appels (moteur SSH).</string>
+    <string name="settings_hotspot">Partage de connexion</string>
+    <string name="hotspot_share">Partager via un proxy SOCKS5</string>
+    <string name="hotspot_desc">Les appareils du réseau local peuvent utiliser le tunnel avec un identifiant.</string>
+    <string name="hotspot_credentials">Port %1$d · utilisateur %2$s · mot de passe %3$s</string>
+    <string name="settings_integrations">Intégrations</string>
+    <string name="integration_hosts">Domaines ou IP supplémentaires</string>
+    <string name="settings_battery">Batterie</string>
+    <string name="battery_desc">Exclure l\'application des optimisations de batterie évite l\'arrêt du tunnel en veille.</string>
+    <string name="battery_button">Exempter de l\'optimisation</string>
+    <string name="battery_ok">L\'application est déjà exemptée</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Tunnel VPN</string>
+    <string name="notif_title_connected">Tunnel actif</string>
+    <string name="notif_title_connecting">Connexion en cours…</string>
+    <string name="notif_title_reconnecting">Reconnexion…</string>
+    <string name="notif_text">↓ %1$s   ↑ %2$s   ·   %3$s</string>
+    <string name="notif_wait">Veuillez patienter</string>
+    <string name="notif_disconnect">Déconnecter</string>
+
+    <!-- Messages et erreurs -->
+    <string name="msg_import_done">%1$d profil(s) importé(s)</string>
+    <string name="msg_import_none">Aucun profil valide trouvé</string>
+    <string name="msg_import_failed">Import impossible : fichier invalide, phrase secrète incorrecte ou configuration expirée</string>
+    <string name="msg_export_done">Configuration exportée</string>
+    <string name="msg_export_failed">Export impossible</string>
+    <string name="msg_no_profile">Ajoutez d\'abord un profil</string>
+    <string name="err_profile_missing">Profil introuvable</string>
+    <string name="err_vpn_denied">Interface VPN refusée par le système</string>
+    <string name="err_engine_missing">Moteur réseau absent : ajoutez l\'AAR dans app/libs (voir le README)</string>
+    <string name="err_expired">Cette configuration a expiré</string>
+    <string name="err_rooted">Cette configuration est interdite sur les appareils rootés</string>
+    <string name="err_mobile_only">Cette configuration n\'est utilisable qu\'avec les données mobiles</string>
+    <string name="err_tunnel_lost">Tunnel interrompu</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bouclier + T évidé -->
+    <path
+        android:fillColor="#22D3EE"
+        android:fillType="evenOdd"
+        android:pathData="M54,26 L79,35 V54 C79,69 68,79 54,84 C40,79 29,69 29,54 V35 Z M43,43 H65 V50 H57.5 V70 H50.5 V50 H43 Z" />
+</vector>
